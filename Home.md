@@ -6,7 +6,7 @@ Welcome to the DINGUS wiki!
 
 - [**Introduction**](https://github.com/hackpgh/dingus/wiki#introduction)
     - [About DINGUS](https://github.com/hackpgh/dingus/wiki#about-dingus)
-    - [Project Breakdown and Intent](https://github.com/hackpgh/dingus/wiki#project-breakdown-and-intent)
+    - [Project Breakdown and Intent](https://github.com/hackpgh/DINGUS/wiki/Project-Breakdown-and-Intent)
 - [**Getting Started**](https://github.com/hackpgh/dingus/wiki#getting-started)
     - [Installation Guide](https://github.com/hackpgh/dingus/wiki#installation-guide)
 	    - [Windows](https://github.com/hackpgh/dingus/wiki#windows-version)
