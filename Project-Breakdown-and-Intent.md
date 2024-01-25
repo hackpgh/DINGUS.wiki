@@ -1,4 +1,4 @@
-# Project Analysis and Intent
+# Project Breakdown and Intent
 
 ## Overview
 
